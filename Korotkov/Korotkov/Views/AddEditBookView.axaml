@@ -1,0 +1,36 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:viewmodels="using:Korotkov.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="500"
+             x:Class="Korotkov.Views.AddEditBookView"
+             x:DataType="viewmodels:AddEditBookViewModel">
+
+    <Border Padding="20">
+        <StackPanel Spacing="10" Width="350">
+            <TextBlock Text="Добавление книги" FontSize="18" 
+                       HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+            <TextBox Text="{Binding Title}" Watermark="Название" />
+            <TextBox Text="{Binding Author}" Watermark="Автор" />
+            <TextBox Text="{Binding Description}" Watermark="Описание" AcceptsReturn="True" Height="80" />
+
+            <NumericUpDown Value="{Binding Price}" Minimum="0" Increment="10" Watermark="Цена" />
+            <NumericUpDown Value="{Binding CountShop}" Minimum="0" Watermark="Количество в магазине" />
+            <NumericUpDown Value="{Binding CountStock}" Minimum="0" Watermark="Количество на складе" />
+
+            <ComboBox ItemsSource="{Binding Genres}" 
+                      SelectedItem="{Binding SelectedGenre}"
+                      DisplayMemberBinding="{Binding Title}"
+                      PlaceholderText="Выберите жанр" />
+
+            <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" TextWrapping="Wrap" />
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="10" Margin="0,10,0,0">
+                <Button Content="Сохранить" Command="{Binding SaveAsyncCommand}" Width="100" />
+                <Button Content="Отмена" Command="{Binding CancelCommand}" Width="100" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</UserControl>

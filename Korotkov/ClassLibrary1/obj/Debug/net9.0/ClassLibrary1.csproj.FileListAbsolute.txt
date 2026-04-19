@@ -1,0 +1,11 @@
+C:\tests\Korotkov\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.deps.json
+C:\tests\Korotkov\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.dll
+C:\tests\Korotkov\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.pdb
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.GeneratedMSBuildEditorConfig.editorconfig
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.AssemblyInfoInputs.cache
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.AssemblyInfo.cs
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.csproj.CoreCompileInputs.cache
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.dll
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\refint\ClassLibrary1.dll
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.pdb
+C:\tests\Korotkov\ClassLibrary1\obj\Debug\net9.0\ref\ClassLibrary1.dll
